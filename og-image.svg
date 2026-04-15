@@ -1,0 +1,20 @@
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f1923"/>
+      <stop offset="50%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#0f3460"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e4af2f"/>
+      <stop offset="50%" style="stop-color:#f7d774"/>
+      <stop offset="100%" style="stop-color:#e4af2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <text x="600" y="250" font-family="Arial Black,sans-serif" font-size="120" fill="url(#gold)" text-anchor="middle" font-weight="900">18TOTO</text>
+  <text x="600" y="350" font-family="Arial,sans-serif" font-size="32" fill="#ffffff" text-anchor="middle">Panduan Komplet Strategi Jitu</text>
+  <text x="600" y="400" font-family="Arial,sans-serif" font-size="32" fill="#ffffff" text-anchor="middle">Menguasai Arena Game Terbaru</text>
+  <rect x="350" y="450" width="500" height="60" rx="30" fill="url(#gold)"/>
+  <text x="600" y="490" font-family="Arial,sans-serif" font-size="24" fill="#0a0e17" text-anchor="middle" font-weight="700">BACA PANDUAN LENGKAP</text>
+</svg>
